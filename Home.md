@@ -20,5 +20,5 @@ General Pipeline:
 * Binning (paper: manual binning using ESOM???, I will use:metabat)
 * Quality control of binning (paper: checkM, see supplementary information for details)
 * Functional annotation; mapping RNAseq data to genome (paper: bwa)
-* Phylogenetic reconstruction
+* Phylogenetic reconstruction (prokka - bacterial genomes)
 
