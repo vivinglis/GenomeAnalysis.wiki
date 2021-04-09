@@ -22,3 +22,6 @@ General Pipeline:
 * Functional annotation; mapping RNAseq data to genome (paper: bwa)
 * Phylogenetic reconstruction (prokka - bacterial genomes)
 
+
+
+*** This is all I've had time to do as of 2021-04-09, will continue with project plan next week. ***
