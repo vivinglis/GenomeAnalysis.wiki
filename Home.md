@@ -1,10 +1,17 @@
 # GenomeAnalysis Wiki
 
-What to include in the wiki:
+This wiki contains the following:
+* Project Plan: outlines the project, including timeline, goals, etc.
+* Data Management Plan: a plan for how to structure and store data and metadata.
+* Methods: description of the analyses performed and their results, including biological interpretations.
+* Daily Log: a general description of what I did and when.
 
-* A section for each analysis you run (quality control, assembly, RNA mapping, etc) with explanations on methods you are using, the results you got, a short discussion about them, etc
-* Any general thoughts, discussions, speculation, etc that you may have about the project and your overall results
-* BIOLOGICAL INTERPRETATIONS OF RESULTS
+
+Remember to include in the wiki:
+
+> * A section for each analysis you run (quality control, assembly, RNA mapping, etc) with explanations on methods you are using, the results you got, a short discussion about them, etc
+> * Any general thoughts, discussions, speculation, etc that you may have about the project and your overall results
+> * BIOLOGICAL INTERPRETATIONS OF RESULTS
 
 
 ### Data Management
