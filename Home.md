@@ -61,9 +61,6 @@ Binning & QC
 
 |Date|Activity|
 |--------|--------|
-|    2021-03-26    |    Seminar - introduction to project and to paper.
-Creation of GitHub repository.
-Created wiki for project.
-Wrote basic version of Project Plan.    |
+|    2021-03-26    |    Seminar - introduction to project and to paper. Creation of GitHub repository. Created wiki for project. Wrote basic version of Project Plan.    |
 |    2021-04-15    |    Extensive updates to Project Plan and Project Wiki.    |
 
