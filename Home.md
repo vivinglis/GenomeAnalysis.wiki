@@ -1,4 +1,4 @@
-# GenomeAnalysis Wiki
+# Welcome to the GenomeAnalysis Wiki!
 
 This wiki contains the following:
 * Project Plan: outlines the project, including timeline, goals, etc.
