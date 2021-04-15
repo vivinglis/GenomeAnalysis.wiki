@@ -83,3 +83,4 @@ Binning & QC
 - [ ] For "fun" make project flow diagram
 - [ ] Add goals / Hypotheses to project plan
 - [ ] Create Metadata spreadsheet
+- [ ] At the very end, divide wiki into pages.
