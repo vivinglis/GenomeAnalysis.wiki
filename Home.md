@@ -13,12 +13,12 @@ Identify species present, and find out what they're actually doing (metabolism).
 
 General Pipeline:
 * Quality control of raw reads (paper: ??, I will use: fastqc), _Time: 15 mins_
-* Trim reads (paper: scythe and sickle Q<30, student manual: trimmomatic, I will use: sickle and scythe), **Time: 15 mins**
-* Quality control of trimmed reads (paper: ??, I will use: fastqc), **Time: 1h**
-* Assembly (paper: IDBA-UD, I will use: megahit), **Time: 6h (2 cores)**
-* Quality control of assembly (paper: ??, I will use: QUAST), **Time: 45 mins (2 cores)**
-* Binning (paper: manual binning using ESOM???, I will use:metabat), **Time: 30 mins (2 cores)**
-* Quality control of binning (paper: checkM, see supplementary information for details), **Time: 2h (2 cores)**
-* Functional annotation; mapping RNAseq data to genome (paper: bwa), **Time: 6h (2 cores)**
-* Phylogenetic reconstruction (prokka - bacterial genomes), **Time: 1h (2 cores)**
+* Trim reads (paper: scythe and sickle Q<30, student manual: trimmomatic, I will use: sickle and scythe), _Time: 15 mins_
+* Quality control of trimmed reads (paper: ??, I will use: fastqc), _Time: 1h_
+* Assembly (paper: IDBA-UD, I will use: megahit), _Time: 6h (2 cores)_
+* Quality control of assembly (paper: ??, I will use: QUAST), _Time: 45 mins (2 cores)_
+* Binning (paper: manual binning using ESOM???, I will use:metabat), _Time: 30 mins (2 cores)
+* Quality control of binning (paper: checkM, see supplementary information for details), _Time: 2h (2 cores)_
+* Functional annotation; mapping RNAseq data to genome (paper: bwa), _Time: 6h (2 cores)_
+* Phylogenetic reconstruction (prokka - bacterial genomes), _Time: 1h (2 cores)_
 
