@@ -41,35 +41,35 @@ There are two major time bottlenecks - assembly (6 hours) and functional annotat
 
 Below is a suggested data structure - edit accordingly.
 
-genome_analyses/
-├── analyses
-│ ├── 01_preprocessing
-│ │ ├── trimming_software
-│ │ │ ├── conditionA.trim.fastq.gz -> ../../../data/trimmed_data/SRR00001.trimmed.fastq.gz
-│ │ │ └── conditionB.trim.fastq.gz -> ../../../data/trimmed_data/SRR00002.trimmed.fastq.gz
-│ │ ├── fastqc_raw
-│ │ │ └── fastqc_report.txt
-│ │ └── fastqc_trim
-│ │ └── fastqc_report.txt
-│ ├── 02_genome_assembly
-│ │ ├── assembly_softwareA_settingsX
-│ │ └── assembly_softwareB_settingsX
-│ └── 03_structural_annotation
-│ └── annotation_software_settingsX
-├── code
-│ ├── 0_gather_data.sh
-│ ├── 1_preprocessing.sh
-│ ├── 2_genome_assembly.sh
-│ └── 3_structural_annotation.sh
-└── data
-├── metadata
-│ └── sample_information.csv
-├── raw_data
-│ ├── SRR000002.fastq.gz
-│ └── SRR00001.fastq.gz
-└── trimmed_data
-├── SRR00001.trimmed.fastq.gz
-└── SRR00002.trimmed.fastq.gz
+* > genome_analyses/
+* > ├── analyses
+* > │ ├── 01_preprocessing
+* > │ │ ├── trimming_software
+* > │ │ │ ├── conditionA.trim.fastq.gz -> ../../../data/trimmed_data/SRR00001.trimmed.fastq.gz
+* > │ │ │ └── conditionB.trim.fastq.gz -> ../../../data/trimmed_data/SRR00002.trimmed.fastq.gz
+* > │ │ ├── fastqc_raw
+* > │ │ │ └── fastqc_report.txt
+* > │ │ └── fastqc_trim
+* > │ │ └── fastqc_report.txt
+* > │ ├── 02_genome_assembly
+* > │ │ ├── assembly_softwareA_settingsX
+* > │ │ └── assembly_softwareB_settingsX
+* > │ └── 03_structural_annotation
+* > │ └── annotation_software_settingsX
+* > ├── code
+* > │ ├── 0_gather_data.sh
+* > │ ├── 1_preprocessing.sh
+* > │ ├── 2_genome_assembly.sh
+* > │ └── 3_structural_annotation.sh
+* > └── data
+* > ├── metadata
+* > │ └── sample_information.csv
+* > ├── raw_data
+* > │ ├── SRR000002.fastq.gz
+* > │ └── SRR00001.fastq.gz
+* > └── trimmed_data
+* > ├── SRR00001.trimmed.fastq.gz
+* > └── SRR00002.trimmed.fastq.gz
 
 
 
@@ -99,7 +99,7 @@ Binning & QC
 |Date|Activity|
 |--------|--------|
 |    2021-03-26    |    Seminar - introduction to project and to paper. Creation of GitHub repository. Created wiki for project. Wrote basic version of Project Plan.    |
-|    2021-04-15    |    Extensive updates to Project Plan and Project Wiki.    |
+|    2021-04-15    |    Extensive updates to Project Plan and Project Wiki. Individual progress meeting with Dasha.    |
 
 
 ***
