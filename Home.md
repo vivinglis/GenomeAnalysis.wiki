@@ -1,5 +1,12 @@
-Welcome to the GenomeAnalysis wiki!
+# GenomeAnalysis Wiki
 
+What to include in the wiki:
+* Which paper you are working with
+* Your project plan
+* Your goals/hypotheses
+* A section for each analysis you run (quality control, assembly, RNA mapping, etc) with explanations on methods you are using, the results you got, a short discussion about them, etc
+* Any general thoughts, discussions, speculation, etc that you may have about the project and your overall results
+* Also suggested: A daily log of what you did on each day of work
 
 ## Project Plan
 
@@ -11,7 +18,7 @@ Supplementary information can be found [here](https://figshare.com/articles/data
 General aims:
 Identify species present, and find out what they're actually doing (metabolism).
 
-General Pipeline:
+### General Pipeline:
 * Quality control of raw reads (paper: ??, I will use: fastqc), _Time: 15 mins_
 * Trim reads (paper: scythe and sickle Q<30, student manual: trimmomatic, I will use: sickle and scythe), _Time: 15 mins_
 * Quality control of trimmed reads (paper: ??, I will use: fastqc), _Time: 1h_
@@ -21,4 +28,31 @@ General Pipeline:
 * Quality control of binning (paper: checkM, see supplementary information for details), _Time: 2h (2 cores)_
 * Functional annotation; mapping RNAseq data to genome (paper: bwa), _Time: 6h (2 cores)_
 * Phylogenetic reconstruction (prokka - bacterial genomes), _Time: 1h (2 cores)_
+
+There are two major time bottlenecks - assembly (6 hours) and functional annotation (also 6 hours).
+***
+
+### Deadlines
+* w 14: Project Plan - deadline met.
+* w 15: Assembly - will need to work over the weekend to meet the deadline.
+* w 16: Binning
+* w 17: Binning QC and RNA mapping
+* w 18: Phylogenetic reconstruction
+
+***
+
+### Data Management
+
+
+***
+
+# Methods
+
+QC - Trim - QC
+
+
+Assembly & QC
+
+
+Binning & QC
 
