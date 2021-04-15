@@ -12,7 +12,7 @@ General aims:
 Identify species present, and find out what they're actually doing (metabolism).
 
 General Pipeline:
-* Quality control of raw reads (paper: ??, I will use: fastqc), **Time: 15 mins**
+* Quality control of raw reads (paper: ??, I will use: fastqc), _**Time: 15 mins**_
 * Trim reads (paper: scythe and sickle Q<30, student manual: trimmomatic, I will use: sickle and scythe), **Time: 15 mins**
 * Quality control of trimmed reads (paper: ??, I will use: fastqc), **Time: 1h**
 * Assembly (paper: IDBA-UD, I will use: megahit), **Time: 6h (2 cores)**
