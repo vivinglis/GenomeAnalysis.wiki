@@ -73,3 +73,4 @@ Binning & QC
 - [ ] Go through paper again
 - [ ] For "fun" make project flow diagram
 - [ ] Add goals / Hypotheses to project plan
+- [ ] Create Metadata spreadsheet
