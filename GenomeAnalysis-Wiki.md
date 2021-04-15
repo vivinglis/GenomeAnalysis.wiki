@@ -1,12 +1,10 @@
-# GenomeAnalysis Wiki
-
 What to include in the wiki:
 
 * A section for each analysis you run (quality control, assembly, RNA mapping, etc) with explanations on methods you are using, the results you got, a short discussion about them, etc
 * Any general thoughts, discussions, speculation, etc that you may have about the project and your overall results
 * BIOLOGICAL INTERPRETATIONS OF RESULTS
 
-## Project Plan
+# Project Plan
 
 This project is based on the paper by Thrash et al (2017): 
 [Metabolic Roles of Uncultivated Bacterioplankton Lineages in the Northern Gulf of Mexico “Dead Zone”](https://doi.org/10.1128/mBio.01017-17)
