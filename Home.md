@@ -28,11 +28,11 @@ Remember to include in the wiki:
 ## To Do (Notes to Myself)
 
 - [x] Write Project Plan
+- [x] Divide wiki into pages.
+- [x] Check-in meeting with Dasha 2021-04-15 at 15:45.
 - [ ] Write Data Management Plan
 - [ ] Write info about data in wiki (metadata etc, see student manual for details)
-- [x] Check-in meeting with Dasha 2021-04-15 at 15:45.
 - [ ] Go through paper again
 - [ ] For "fun" make project flow diagram
 - [ ] Add goals / Hypotheses to project plan
 - [ ] Create Metadata spreadsheet
-- [ ] At the very end, divide wiki into pages.
