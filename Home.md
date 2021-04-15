@@ -30,7 +30,6 @@ Identify species present, and find out what they're actually doing (metabolism).
 * Phylogenetic reconstruction (prokka - bacterial genomes), _Time: 1h (2 cores)_
 
 There are two major time bottlenecks - assembly (6 hours) and functional annotation (also 6 hours).
-***
 
 ### Deadlines
 * w 14: Project Plan - deadline met.
@@ -39,14 +38,13 @@ There are two major time bottlenecks - assembly (6 hours) and functional annotat
 * w 17: Binning QC and RNA mapping
 * w 18: Phylogenetic reconstruction
 
-***
 
 ### Data Management
 
 
 ***
 
-# Methods
+## Methods
 
 QC - Trim - QC
 
