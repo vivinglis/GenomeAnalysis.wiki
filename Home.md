@@ -1,9 +1,9 @@
 # Welcome to the GenomeAnalysis Wiki!
 
 This wiki contains the following:
-* Project Plan: outlines the project, including timeline, goals, etc.
-* Data Management Plan: a plan for how to structure and store data and metadata.
-* Analysis: description of the analyses performed and their results, including biological interpretations.
+* [Project Plan](https://github.com/vivinglis/GenomeAnalysis/wiki/1.-Project-Plan): outlines the project, including timeline, goals, etc.
+* [Data Management Plan](https://github.com/vivinglis/GenomeAnalysis/wiki/2.-Data-Management-Plan): a plan for how to structure and store data and metadata.
+* [Analysis](https://github.com/vivinglis/GenomeAnalysis/wiki/3.-Analysis): description of the analyses performed and their results, including biological interpretations.
 * Daily Log: a general description of what I did and when.
 
 
