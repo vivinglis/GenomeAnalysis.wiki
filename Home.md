@@ -1,7 +1,8 @@
 # GenomeAnalysis Wiki
 
 What to include in the wiki:
-* Which paper you are working with
+
+* ~~Which paper you are working with~~
 * Your project plan
 * Your goals/hypotheses
 * A section for each analysis you run (quality control, assembly, RNA mapping, etc) with explanations on methods you are using, the results you got, a short discussion about them, etc
@@ -54,3 +55,10 @@ Assembly & QC
 
 Binning & QC
 
+***
+
+## Daily Log
+
+2021-04-15:
+
+Extensive updates to Project Plan and Project Wiki.
