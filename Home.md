@@ -66,10 +66,10 @@ Binning & QC
 
 ## To Do (Notes to Myself)
 
-[x] Write Project Plan
-[ ] Write Data Management Plan
-[ ] Write info about data in wiki (metadata etc, see student manual for details)
-[ ] Check-in meeting with Dasha 2021-04-15 at 15:45.
-[ ] Go through paper again
-[ ] For "fun" make project flow diagram
-[ ] Add goals / Hypotheses to project plan
+- [x] Write Project Plan
+- [ ] Write Data Management Plan
+- [ ] Write info about data in wiki (metadata etc, see student manual for details)
+- [ ] Check-in meeting with Dasha 2021-04-15 at 15:45.
+- [ ] Go through paper again
+- [ ] For "fun" make project flow diagram
+- [ ] Add goals / Hypotheses to project plan
