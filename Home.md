@@ -43,7 +43,7 @@ There are two major time bottlenecks - assembly (6 hours) and functional annotat
 
 
 
-## Metadata
+#### Metadata
 
 The spreadsheet with the metadata can be found [here](https://docs.google.com/spreadsheets/d/14asmAz9bGY2Ze3TRD-lEXLUNAKdh2trXhlxMIGghjeU/edit?usp=sharing).
 
