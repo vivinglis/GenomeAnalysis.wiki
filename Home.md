@@ -2,12 +2,9 @@
 
 What to include in the wiki:
 
-* ~~Which paper you are working with~~
-* Your project plan
-* Your goals/hypotheses
 * A section for each analysis you run (quality control, assembly, RNA mapping, etc) with explanations on methods you are using, the results you got, a short discussion about them, etc
 * Any general thoughts, discussions, speculation, etc that you may have about the project and your overall results
-* Also suggested: A daily log of what you did on each day of work
+* BIOLOGICAL INTERPRETATIONS OF RESULTS
 
 ## Project Plan
 
@@ -64,3 +61,15 @@ Binning & QC
 |    2021-03-26    |    Seminar - introduction to project and to paper. Creation of GitHub repository. Created wiki for project. Wrote basic version of Project Plan.    |
 |    2021-04-15    |    Extensive updates to Project Plan and Project Wiki.    |
 
+
+***
+
+## To Do (Notes to Myself)
+
+[x] Write Project Plan
+[ ] Write Data Management Plan
+[ ] Write info about data in wiki (metadata etc, see student manual for details)
+[ ] Check-in meeting with Dasha 2021-04-15 at 15:45.
+[ ] Go through paper again
+[ ] For "fun" make project flow diagram
+[ ] Add goals / Hypotheses to project plan
