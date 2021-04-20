@@ -26,14 +26,6 @@ Remember to include in the wiki:
 ***
 
 ## To Do (Notes to Myself)
-
-- [x] Write Project Plan
-- [x] Divide wiki into pages.
-- [x] Check-in meeting with Dasha 2021-04-15 at 15:45.
-- [x] Run FastQC on raw RNA reads
-- [x] Write Data Management Plan
-- [x] Create Metadata spreadsheet
-
 - [ ] Make Data Management Plan prettier
 - [ ] Edit metadata spreadsheet
 - [ ] Put metadata spreadsheet in repository
