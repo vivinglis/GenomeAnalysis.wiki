@@ -30,9 +30,23 @@ Remember to include in the wiki:
 - [x] Write Project Plan
 - [x] Divide wiki into pages.
 - [x] Check-in meeting with Dasha 2021-04-15 at 15:45.
-- [ ] Write Data Management Plan
+- [x] Run FastQC on raw RNA reads
+- [x] Write Data Management Plan
+- [x] Create Metadata spreadsheet
+
+- [ ] Make Data Management Plan prettier
+- [ ] Edit metadata spreadsheet
+- [ ] Put metadata spreadsheet in repository
 - [ ] Write info about data in wiki (metadata etc, see student manual for details)
 - [ ] Go through paper again
 - [ ] For "fun" make project flow diagram
 - [ ] Add goals / Hypotheses to project plan
-- [ ] Create Metadata spreadsheet
+
+- [ ] Rename output for RNA fastqc (write script)
+- [ ] Run fastqc on trimmed DNA reads
+- [ ] Run trimmomatic on RNA reads
+- [ ] Make preprocessing script nice and neat - add versions of software, and load modules
+
+- [ ] Check kmer parameters on paper for assembly
+- [ ] Run assembly on DNA trimmed reads
+
