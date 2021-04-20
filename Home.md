@@ -34,11 +34,7 @@ Remember to include in the wiki:
 - [ ] For "fun" make project flow diagram
 - [ ] Add goals / Hypotheses to project plan
 
-- [ ] Rename output for RNA fastqc (write script)
-- [ ] Run fastqc on trimmed DNA reads
 - [ ] Run trimmomatic on RNA reads
 - [ ] Make preprocessing script nice and neat - add versions of software, and load modules
-
-- [ ] Check kmer parameters on paper for assembly
 - [ ] Run assembly on DNA trimmed reads
 
