@@ -21,7 +21,7 @@ Remember to include in the wiki:
 |--------|--------|
 |    2021-03-26    |    Seminar - introduction to project and to paper. Creation of GitHub repository. Created wiki for project. Wrote basic version of Project Plan.    |
 |    2021-04-15    |    Extensive updates to Project Plan and Project Wiki. Individual progress meeting with Dasha.    |
-
+|    2021-04-20    |    Copied repository locally on UPPMAX and on laptop. Created folder structure according to data management plan. Soft links to data, general preprocessing which included running fastQC on RNA raw reads. Wasted time trying to write a good renaming script for files. Ran fastQC on trimmed DNA reads, began writing script for DNA assembly.|
 
 ***
 
