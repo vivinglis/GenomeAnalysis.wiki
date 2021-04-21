@@ -23,7 +23,7 @@ Remember to include in the wiki:
 |    2021-04-15    |    Extensive updates to Project Plan and Project Wiki. Individual progress meeting with Dasha.    |
 |    2021-04-20    |    Copied repository locally on UPPMAX and on laptop. Created folder structure according to data management plan. Soft links to data, general preprocessing which included running fastQC on RNA raw reads and fastQC on trimmed DNA reads. Wrote scripts for trimming RNA reads and for DNA assembly.|
 |    2021-04-21    |    After some minor issues, trimmed RNA reads (went suspiciously quickly), ran fastqc on trimmed RNA reads, began DNA assembly - gave it 20 hours to run. DNA assembly completed after 4 hours, likely due to additional kmer parameters. Submitted script to run metaquast.py on the metagenomic assemblies for sites D1 and D3.    |
-|    2021-04-22    |    Check     |
+|    2021-04-22    |    TBC     |
 
 ***
 
