@@ -24,7 +24,7 @@ Remember to include in the wiki:
 |    2021-04-20    |    Copied repository locally on UPPMAX and on laptop. Created folder structure according to data management plan. Soft links to data, general preprocessing which included running fastQC on RNA raw reads and fastQC on trimmed DNA reads. Wrote scripts for trimming RNA reads and for DNA assembly.|
 |    2021-04-21    |    After some minor issues, trimmed RNA reads (went suspiciously quickly), ran fastqc on trimmed RNA reads, began DNA assembly - gave it 20 hours to run. DNA assembly completed after 4 hours, likely due to additional kmer parameters. Submitted script to run metaquast.py on the metagenomic assemblies for sites D1 and D3.    |
 |    2021-05-03    |    Checked output from metaquast. Wrote script to run metabat and submitted batch job. Read up on CheckM so that I could run it. Metabat finished running and gave 12 bins for D1 and 21 bins for D3.     |
-|    2021-05-03    |    Will aim to run CheckM today.     |
+|    2021-05-04    |    Will aim to run CheckM today.     |
 
 
 ***
