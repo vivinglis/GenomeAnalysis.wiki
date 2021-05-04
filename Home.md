@@ -39,9 +39,15 @@ Remember to include in the wiki:
 - [ ] Add goals / Hypotheses to project plan
 - [ ] Make preprocessing script nice and neat - add versions of software, and load modules
 ***
-- [x] Read up on running metabat. 
-- [x] Write script for metabat. 
-- [x] Run it (if you have time).
 - [ ] Read up on checkM
 - [ ] Write checkM script
 - [ ] run checkM (Quality control of bins)
+- [ ] read up on prokka script
+- [ ] write prokka script
+- [ ] run prokka script
+- [ ] read up on bwa
+- [ ] write BWA script
+- [ ] run BWA
+- [ ] read up on phylophlan
+- [ ] write phylophlan script
+- [ ] run phylophlan
