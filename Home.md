@@ -39,10 +39,10 @@ Remember to include in the wiki:
 - [ ] Add goals / Hypotheses to project plan
 - [ ] Make preprocessing script nice and neat - add versions of software, and load modules
 ***
-- [ ] Read up on checkM
+- [x] Read up on checkM
 - [ ] Write checkM script
 - [ ] run checkM (Quality control of bins)
-- [ ] read up on prokka script
+- [x] read up on prokka script
 - [ ] write prokka script
 - [ ] run prokka script
 - [ ] read up on bwa
