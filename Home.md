@@ -5,19 +5,19 @@ This wiki contains the following:
 * [Data Management Plan](https://github.com/vivinglis/GenomeAnalysis/wiki/2.-Data-Management-Plan): a plan for how to structure and store data and metadata.
 * Analysis: including description of methods, analysis of results and biological interpretation, as well as general reflections and answers to questions from the Student Manual.
    * [Preprocessing](https://github.com/vivinglis/GenomeAnalysis/wiki/3.-Preprocessing): QC of raw reads - trimming - QC of trimmed reads, answers to questions on "Reads quality control" and "Reads preprocessing".
-* [Assembly](https://github.com/vivinglis/GenomeAnalysis/wiki/4.-Assembly):
-* [Binning](https://github.com/vivinglis/GenomeAnalysis/wiki/5.-Binning)
-* [Annotation](https://github.com/vivinglis/GenomeAnalysis/wiki/6.-Annotation)
-* [RNA Mapping]
-* Phylogenetic Placement
-* Extra Analyses
+   * [Assembly](https://github.com/vivinglis/GenomeAnalysis/wiki/4.-Assembly):
+   * [Binning](https://github.com/vivinglis/GenomeAnalysis/wiki/5.-Binning)
+   * [Annotation](https://github.com/vivinglis/GenomeAnalysis/wiki/6.-Annotation)
+   * [RNA Mapping]
+   * Phylogenetic Placement
+   * Extra Analyses
 * [Daily Log](https://github.com/vivinglis/GenomeAnalysis/wiki#daily-log): a general description of what I did and when.
 
 
 ## General Reflections
 
 - I wasn't able to keep up with the deadlines due to illness. This severely impacted my ability to do everything I wanted to in this project.
-- I know that stuff takes longer than you think it does, but that is more true than I realised. Running software is one thing, but debugging and reading up about various software (and associated options) takes way longer.
+- I know that stuff takes longer than you think it does, but that is more true than I realised. Running software is one thing, but debugging and reading up about various software (and associated options) is what really takes time. I also fell down a few rabbit holes (for example getting way to into CheckM) when I should have been doing other stuff.
 - Open source tools are great, but the quality of the documentation really varies. Some are straightforward and understandable (prokka, FastQC), while others are a nightmare (PhyloPhlAn).
 
 ***
