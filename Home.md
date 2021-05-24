@@ -3,15 +3,15 @@
 This wiki contains the following:
 * [Project Plan](https://github.com/vivinglis/GenomeAnalysis/wiki/1.-Project-Plan): outlines the project, including timeline, goals, etc.
 * [Data Management Plan](https://github.com/vivinglis/GenomeAnalysis/wiki/2.-Data-Management-Plan): a plan for how to structure and store data and metadata.
-* Various methods and steps of analysis
+* Various methods and analyses
 * [Daily Log](https://github.com/vivinglis/GenomeAnalysis/wiki#daily-log): a general description of what I did and when.
 
 
-Remember to include in the wiki:
+## General Reflections
 
-> * A section for each analysis you run (quality control, assembly, RNA mapping, etc) with explanations on methods you are using, the results you got, a short discussion about them, etc
-> * Any general thoughts, discussions, speculation, etc that you may have about the project and your overall results
-> * BIOLOGICAL INTERPRETATIONS OF RESULTS
+- I wasn't able to keep up with the deadlines due to illness. This severely impacted my ability to do everything I wanted to in this project.
+- I know that stuff takes longer than you think it does, but that is more true than I realised. Running software is one thing, but debugging and reading up about various software (and associated options) takes way longer.
+- Open source tools are great, but the quality of the documentation really varies. Some are straightforward and understandable (prokka, FastQC), while others are a nightmare (PhyloPhlAn).
 
 ***
 
@@ -39,17 +39,3 @@ Remember to include in the wiki:
 - [ ] Add goals / Hypotheses to project plan
 - [ ] Make preprocessing script nice and neat - add versions of software, and load modules
 ***
-- [x] Read up on checkM
-- [x] Write checkM script
-- [x] run checkM (Quality control of bins)
-- [ ] modify bins based on checkM results
-- [ ] rerun checkM script
-- [x] read up on prokka script
-- [ ] write prokka script
-- [ ] run prokka script
-- [ ] read up on bwa
-- [ ] write BWA script
-- [ ] run BWA
-- [ ] read up on phylophlan
-- [ ] write phylophlan script
-- [ ] run phylophlan
