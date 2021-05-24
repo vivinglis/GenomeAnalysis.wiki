@@ -3,7 +3,14 @@
 This wiki contains the following:
 * [Project Plan](https://github.com/vivinglis/GenomeAnalysis/wiki/1.-Project-Plan): outlines the project, including timeline, goals, etc.
 * [Data Management Plan](https://github.com/vivinglis/GenomeAnalysis/wiki/2.-Data-Management-Plan): a plan for how to structure and store data and metadata.
-* Various methods and analyses
+* Analysis: including description of methods, analysis of results and biological interpretation, as well as general reflections and answers to questions from the Student Manual.
+   * [Preprocessing](https://github.com/vivinglis/GenomeAnalysis/wiki/3.-Preprocessing): QC of raw reads - trimming - QC of trimmed reads, answers to questions on "Reads quality control" and "Reads preprocessing".
+* [Assembly](https://github.com/vivinglis/GenomeAnalysis/wiki/4.-Assembly):
+* [Binning](https://github.com/vivinglis/GenomeAnalysis/wiki/5.-Binning)
+* [Annotation](https://github.com/vivinglis/GenomeAnalysis/wiki/6.-Annotation)
+* [RNA Mapping]
+* Phylogenetic Placement
+* Extra Analyses
 * [Daily Log](https://github.com/vivinglis/GenomeAnalysis/wiki#daily-log): a general description of what I did and when.
 
 
