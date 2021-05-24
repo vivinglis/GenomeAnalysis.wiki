@@ -14,12 +14,6 @@ This wiki contains the following:
 * [Daily Log](https://github.com/vivinglis/GenomeAnalysis/wiki#daily-log): a general description of what I did and when.
 
 
-## General Reflections
-
-- I wasn't able to keep up with the deadlines due to illness. This severely impacted my ability to do everything I wanted to in this project.
-- I know that stuff takes longer than you think it does, but that is more true than I realised. Running software is one thing, but debugging and reading up about various software (and associated options) is what really takes time. I also fell down a few rabbit holes (for example getting way to into CheckM) when I should have been doing other stuff.
-- Open source tools are great, but the quality of the documentation really varies. Some are straightforward and understandable (prokka, FastQC), while others are a nightmare (PhyloPhlAn).
-
 ***
 
 ## Daily Log
