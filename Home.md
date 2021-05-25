@@ -8,9 +8,9 @@ This wiki contains the following:
    * [Assembly](https://github.com/vivinglis/GenomeAnalysis/wiki/4.-Assembly):
    * [Binning](https://github.com/vivinglis/GenomeAnalysis/wiki/5.-Binning)
    * [Annotation](https://github.com/vivinglis/GenomeAnalysis/wiki/6.-Annotation)
-   * [RNA Mapping]
-   * Phylogenetic Placement
-   * Extra Analyses
+   * [RNA Mapping](https://github.com/vivinglis/GenomeAnalysis/wiki/7.--RNA-Mapping)
+   * [Phylogenetic Placement](https://github.com/vivinglis/GenomeAnalysis/wiki/8.-Phylogenetic-Placement)
+   * [Extra Analyses](https://github.com/vivinglis/GenomeAnalysis/wiki/9.-Extra-Analyses)
 * [Daily Log](https://github.com/vivinglis/GenomeAnalysis/wiki#daily-log): a general description of what I did and when.
 
 
@@ -28,4 +28,4 @@ This wiki contains the following:
 |    2021-05-04    |    Fell down a CheckM rabbit hole. Wrote script to run CheckM, wrote draft script to run prokka. Ran first round of CheckM. Will now attempt to modify the bins to remove contamination. Check-in meeting with Dasha - asked questions about extra analyses and listed what I had left to do.    |
 |    2021-05-23    |    Decided to save extra modification of bins for "extra analyses" and continue with annotation. Ran prokka on all bins at both sites (D1 and D3).    |
 |    2021-05-24    |    Struggled with latest version of phylophlan before finally giving up and running 0.99 instead. Extensive updates to wiki (including answers to student manual questions). Realised that I should probably ditch a couple bins because the quality is so poor.   |
-
+|    2021-05-25    |    TBC.   |
