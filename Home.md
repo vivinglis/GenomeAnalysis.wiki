@@ -8,7 +8,7 @@ This wiki contains the following:
    * [Assembly](https://github.com/vivinglis/GenomeAnalysis/wiki/4.-Assembly): Assembly and QC of assembly, answers to questions on "Genome and Metagenome Assembly" and "Assembly evaluation".
    * [Binning](https://github.com/vivinglis/GenomeAnalysis/wiki/5.-Binning): Binning of assembled contigs and QC of bins, answers to questions on "Binning" and "Binning evaluation".
    * [Annotation](https://github.com/vivinglis/GenomeAnalysis/wiki/6.-Annotation): Annotation of bins, answers to questions on "Annotation". 
-   * [RNA Mapping](https://github.com/vivinglis/GenomeAnalysis/wiki/7.--RNA-Mapping): 
+   * [RNA Mapping](https://github.com/vivinglis/GenomeAnalysis/wiki/7.--RNA-Mapping): Alignment of RNA reads to bins, processed files, read counting, answers to questions on "Mapping", "Post-mapping analyses" and "Read counting".
    * [Phylogenetic Placement](https://github.com/vivinglis/GenomeAnalysis/wiki/8.-Phylogenetic-Placement): Assignment of taxonomic IDs to bins and answers to questions on "Phylogenetic placement".
    * [Extra Analyses](https://github.com/vivinglis/GenomeAnalysis/wiki/9.-Extra-Analyses): Description of a few extra analyses that I would have run if I had the time.
 * [Daily Log](https://github.com/vivinglis/GenomeAnalysis/wiki#daily-log): a general description of what I did and when, mostly so that I could keep track myself. This was very useful - especially when getting error messages from UPPMAX and not seeing them until a week later. The daily log allowed me to go back and identify what I ran that day.
